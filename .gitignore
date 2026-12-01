@@ -1,0 +1,25 @@
+# 生成物可能包含使用者粘贴的文章原文、题目与答案表 —— 切勿提交到公开仓库
+*-content.json
+*_deep_read.html
+demo-content.json
+demo.html
+
+# 截图裁剪产物（可能含账号、姓名、平台水印）
+shot_crops/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Python / 编辑器 / 系统
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 本机临时打包脚本不属于本仓库
+_pack_*.py
