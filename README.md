@@ -57,7 +57,7 @@ ielts-passage-deep-read/
 **环境**：Python 3.9+。`node` 仅用于可选的 JS 语法检查，缺失时脚本自动跳过；截图裁剪示例用到 `Pillow`，不影响主链路。
 
 ```bash
-git clone https://github.com/renyuxin6666-tech/ielts-passage-deep-read.git  # private，需已授权
+git clone https://github.com/renyuxin6666-tech/ielts-passage-deep-read.git
 cd ielts-passage-deep-read
 python scripts/smoke_test.py        # 一键验证：生成示例 → 构建 → 全项自检
 ```
@@ -120,14 +120,14 @@ Skill 面向中文提问触发：「帮我解析这篇文章」「精读一下�
 
 ---
 
-## 版权、隐私与使用边界
+## 版权、隐私与使用边界（公开仓库请读完）
 
 1. **仓库内容**：只包含方法、脚本、模板与一段自造示例短文；没有任何剑桥／雅思真题原文、题目、答案表，也没有用户截图或成绩数据。
-2. **生成物会包含你粘贴的文本**。`*-content.json` 与 `*_deep_read.html` 默认已被 `.gitignore` 忽略——**不要把它们提交到公开仓库**，也不要把答题卡截图（可能含姓名、账号、平台水印）放进仓库。
+2. **生成物会包含你粘贴的文本**。`*-content.json` 与 `*_deep_read.html` 默认已被 `.gitignore` 忽略——**不要把它们提交到任何 Git 仓库（尤其是公开仓库）**，也不要把答题卡截图（可能含姓名、账号、平台水印）放进仓库。
 3. **LICENSE 只覆盖本仓库的代码与文档**，不覆盖你自己的文章、第三方题库或真题集。若要做公开示例，请使用自有文本或已获授权的材料。
 4. **换算表是通用参考值**，不是官方逐次标准；音标未逐词联网核验；词条里的近义词辨析、反义、搭配是整理者所加，不是原文。
 5. **文本与史实冲突时，做题一律以试题文本为准**，不把背景知识带进 T/F/NG 或 YES/NO/NOT GIVEN 判定。
-6. `LICENSE` 的版权人已填为 GitHub 用户名 `renyuxin6666-tech`；若不想授予他人使用权限，可以删掉 `LICENSE`（GitHub 默认「保留所有权利」）。
+6. **本仓库为公开仓库且采用 MIT LICENSE**：版权人 `renyuxin6666-tech`，任何人可依 MIT 条款使用、修改、再分发本仓库的代码与文档。若不想授予这些权限，需删除 `LICENSE` 并把仓库改回 private（无 LICENSE 时 GitHub 默认「保留所有权利」）。
 
 ---
 
@@ -141,7 +141,7 @@ git init
 git add .
 git commit -m "Add self-contained IELTS passage deep-read skill"
 # 若已安装 GitHub CLI：
-gh repo create ielts-passage-deep-read --private --source=. --remote=origin --push
+gh repo create ielts-passage-deep-read --public --source=. --remote=origin --push
 # 没有 gh 时：
 git remote add origin https://github.com/renyuxin6666-tech/ielts-passage-deep-read.git
 git branch -M main
@@ -158,7 +158,7 @@ python scripts/smoke_test.py    # 应输出 SMOKE TEST PASS
 
 若想放进**已有仓库**当子目录，直接把该目录复制进去提交即可；注意别把生成物一起 `git add .`。
 
-**公开 vs 私有**：本仓库当前为 **private**（2026-12-01 创建）。只分享方法可选 public；若你打算把含真题原文的内容 JSON 也放进版本管理，请用 private 仓库，并且仍建议先确认材料的使用权限。
+**公开 vs 私有**：本仓库当前为 **public**（2026-12-01 由 private 切换），便于分享；仓库内只有方法、脚本、模板与自造示例。若你打算把含真题原文的内容 JSON 也放进版本管理，请另建 private 仓库，并先确认材料使用权限。
 
 ---
 

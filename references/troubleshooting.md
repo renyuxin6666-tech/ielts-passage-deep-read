@@ -45,6 +45,6 @@
 
 ## E · 仓库与发布
 
-- `*-content.json` 与 `*_deep_read.html` 会包含使用者粘贴的原文与答案，默认 `.gitignore` 忽略，**不要提交到公开仓库**。
+- `*-content.json` 与 `*_deep_read.html` 会包含使用者粘贴的原文与答案，默认 `.gitignore` 忽略，**不要提交到任何 Git 仓库（尤其是公开仓库）**。
 - 答题卡截图可能含姓名、账号、平台水印，不要放进仓库。
 - 发布前跑 `python scripts/smoke_test.py`、`git grep -n "$HOME"`（检查是否残留本机主目录路径）、`git status --porcelain` 三连。
